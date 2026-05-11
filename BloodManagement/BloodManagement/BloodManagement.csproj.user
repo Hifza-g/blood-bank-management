@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AllDonarDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\Add New Item.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\AllDonarDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\DeleteDonar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\stockdecrease.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\stockincrease.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\UpdateDonardetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
